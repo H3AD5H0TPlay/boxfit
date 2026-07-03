@@ -1,0 +1,33 @@
+# CMake and Build Artifacts
+build/
+out/
+bin/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# IDEs and Editors
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Executables and Logs
+*.exe
+*.dll
+*.so
+*.dylib
+crash.log
+
+# Mac
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
